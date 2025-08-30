@@ -1,0 +1,94 @@
+{
+  "app": {
+    "name": "Smart Budget",
+    "tagline": "Ihr intelligenter Finanzbegleiter"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "transactions": "Transaktionen",
+    "budget": "Budget",
+    "analytics": "Analysen",
+    "goals": "Ziele",
+    "settings": "Einstellungen"
+  },
+  "dashboard": {
+    "welcome": "Willkommen zurück!",
+    "overview": "Hier ist Ihre Finanzübersicht",
+    "totalBalance": "Gesamtsaldo",
+    "income": "Einkommen",
+    "expenses": "Ausgaben",
+    "availableFunds": "Verfügbare Mittel",
+    "thisMonth": "Diesen Monat",
+    "overBudget": "Über Budget",
+    "quickActions": "Schnellaktionen",
+    "addTransaction": "Transaktion hinzufügen",
+    "viewBudget": "Budget anzeigen",
+    "budgetCategories": "Budget-Kategorien",
+    "recentTransactions": "Letzte Transaktionen",
+    "viewAll": "Alle anzeigen",
+    "noTransactions": "Noch keine Transaktionen",
+    "addFirstTransaction": "Fügen Sie Ihre erste Transaktion hinzu, um zu beginnen"
+  },
+  "transactions": {
+    "title": "Transaktionen",
+    "subtitle": "{{count}} Transaktionen",
+    "search": "Transaktionen durchsuchen...",
+    "all": "Alle",
+    "income": "Einkommen",
+    "expense": "Ausgaben",
+    "allCategories": "Alle Kategorien",
+    "date": "Datum",
+    "amount": "Betrag",
+    "total": "Gesamt"
+  },
+  "addTransaction": {
+    "title": "Transaktion hinzufügen",
+    "subtitle": "Verfolgen Sie Ihre Einnahmen und Ausgaben",
+    "amount": "Betrag",
+    "description": "Beschreibung",
+    "category": "Kategorie",
+    "addIncome": "Einkommen hinzufügen",
+    "addExpense": "Ausgabe hinzufügen"
+  },
+  "budget": {
+    "title": "Budget-Kategorien",
+    "subtitle": "Verwalten Sie Ihre Ausgabenlimits",
+    "totalBudget": "Gesamtbudget",
+    "totalSpent": "Gesamtausgaben",
+    "remaining": "Verbleibend"
+  },
+  "analytics": {
+    "title": "Analysen",
+    "subtitle": "Einblicke in Ihre Ausgabenmuster",
+    "savingsRate": "Sparquote",
+    "avgTransaction": "Durchschnittliche Transaktion",
+    "largestExpense": "Größte Ausgabe"
+  },
+  "goals": {
+    "title": "Finanzielle Ziele",
+    "subtitle": "Verfolgen Sie Ihre Sparziele",
+    "addGoal": "Neues Ziel hinzufügen",
+    "goalName": "Zielname",
+    "targetAmount": "Zielbetrag",
+    "targetDate": "Zieldatum"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "subtitle": "App-Präferenzen anpassen",
+    "appearance": "Erscheinungsbild",
+    "theme": "Thema",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System",
+    "language": "Sprache",
+    "currency": "Währung"
+  },
+  "common": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "add": "Hinzufügen",
+    "update": "Aktualisieren"
+  }
+}

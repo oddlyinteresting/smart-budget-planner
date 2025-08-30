@@ -1,0 +1,12 @@
+{
+  "app": { "name": "स्मार्ट बजट", "tagline": "आपका स्मार्ट वित्तीय साथी" },
+  "navigation": { "dashboard": "डैशबोर्ड", "transactions": "लेन-देन", "budget": "बजट", "analytics": "विश्लेषण", "goals": "लक्ष्य", "settings": "सेटिंग्स" },
+  "dashboard": { "welcome": "वापस स्वागत है!", "overview": "यहाँ आपका वित्तीय अवलोकन है", "totalBalance": "कुल शेष", "income": "आय", "expenses": "व्यय", "availableFunds": "उपलब्ध धन", "thisMonth": "इस महीने", "quickActions": "त्वरित कार्य", "addTransaction": "लेन-देन जोड़ें", "viewBudget": "बजट देखें" },
+  "transactions": { "title": "लेन-देन", "search": "लेन-देन खोजें...", "all": "सभी", "income": "आय", "expense": "व्यय", "date": "दिनांक", "amount": "राशि", "total": "कुल" },
+  "addTransaction": { "title": "लेन-देन जोड़ें", "amount": "राशि", "description": "विवरण", "category": "श्रेणी", "addIncome": "आय जोड़ें", "addExpense": "व्यय जोड़ें" },
+  "budget": { "title": "बजट श्रेणियां", "totalBudget": "कुल बजट", "totalSpent": "कुल खर्च", "remaining": "शेष" },
+  "analytics": { "title": "विश्लेषण", "savingsRate": "बचत दर", "avgTransaction": "औसत लेन-देन", "largestExpense": "सबसे बड़ा खर्च" },
+  "goals": { "title": "वित्तीय लक्ष्य", "addGoal": "नया लक्ष्य जोड़ें", "goalName": "लक्ष्य का नाम", "targetAmount": "लक्षित राशि", "targetDate": "लक्षित तारीख" },
+  "settings": { "title": "सेटिंग्स", "appearance": "दिखावट", "theme": "थीम", "light": "हल्का", "dark": "गहरा", "system": "सिस्टम", "language": "भाषा", "currency": "मुद्रा" },
+  "common": { "save": "सेव करें", "cancel": "रद्द करें", "delete": "मिटाएं", "edit": "संपादित करें", "add": "जोड़ें", "update": "अपडेट करें" }
+}

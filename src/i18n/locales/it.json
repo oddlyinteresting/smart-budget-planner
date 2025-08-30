@@ -1,0 +1,12 @@
+{
+  "app": { "name": "Budget Intelligente", "tagline": "Il tuo compagno finanziario intelligente" },
+  "navigation": { "dashboard": "Dashboard", "transactions": "Transazioni", "budget": "Budget", "analytics": "Analisi", "goals": "Obiettivi", "settings": "Impostazioni" },
+  "dashboard": { "welcome": "Bentornato!", "overview": "Ecco la tua panoramica finanziaria", "totalBalance": "Saldo Totale", "income": "Entrate", "expenses": "Spese", "availableFunds": "Fondi disponibili", "thisMonth": "Questo mese", "quickActions": "Azioni Rapide", "addTransaction": "Aggiungi Transazione", "viewBudget": "Visualizza Budget" },
+  "transactions": { "title": "Transazioni", "search": "Cerca transazioni...", "all": "Tutte", "income": "Entrate", "expense": "Spese", "date": "Data", "amount": "Importo", "total": "Totale" },
+  "addTransaction": { "title": "Aggiungi Transazione", "amount": "Importo", "description": "Descrizione", "category": "Categoria", "addIncome": "Aggiungi Entrata", "addExpense": "Aggiungi Spesa" },
+  "budget": { "title": "Categorie Budget", "totalBudget": "Budget Totale", "totalSpent": "Speso Totale", "remaining": "Rimanente" },
+  "analytics": { "title": "Analisi", "savingsRate": "Tasso di Risparmio", "avgTransaction": "Transazione Media", "largestExpense": "Spesa Maggiore" },
+  "goals": { "title": "Obiettivi Finanziari", "addGoal": "Aggiungi Nuovo Obiettivo", "goalName": "Nome Obiettivo", "targetAmount": "Importo Obiettivo", "targetDate": "Data Obiettivo" },
+  "settings": { "title": "Impostazioni", "appearance": "Aspetto", "theme": "Tema", "light": "Chiaro", "dark": "Scuro", "system": "Sistema", "language": "Lingua", "currency": "Valuta" },
+  "common": { "save": "Salva", "cancel": "Annulla", "delete": "Elimina", "edit": "Modifica", "add": "Aggiungi", "update": "Aggiorna" }
+}

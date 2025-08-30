@@ -1,0 +1,12 @@
+{
+  "app": { "name": "智能预算", "tagline": "您的智能财务伴侣" },
+  "navigation": { "dashboard": "仪表板", "transactions": "交易", "budget": "预算", "analytics": "分析", "goals": "目标", "settings": "设置" },
+  "dashboard": { "welcome": "欢迎回来！", "overview": "这是您的财务概览", "totalBalance": "总余额", "income": "收入", "expenses": "支出", "availableFunds": "可用资金", "thisMonth": "本月", "quickActions": "快速操作", "addTransaction": "添加交易", "viewBudget": "查看预算" },
+  "transactions": { "title": "交易", "search": "搜索交易...", "all": "全部", "income": "收入", "expense": "支出", "date": "日期", "amount": "金额", "total": "总计" },
+  "addTransaction": { "title": "添加交易", "amount": "金额", "description": "描述", "category": "类别", "addIncome": "添加收入", "addExpense": "添加支出" },
+  "budget": { "title": "预算类别", "totalBudget": "总预算", "totalSpent": "总支出", "remaining": "剩余" },
+  "analytics": { "title": "分析", "savingsRate": "储蓄率", "avgTransaction": "平均交易", "largestExpense": "最大支出" },
+  "goals": { "title": "财务目标", "addGoal": "添加新目标", "goalName": "目标名称", "targetAmount": "目标金额", "targetDate": "目标日期" },
+  "settings": { "title": "设置", "appearance": "外观", "theme": "主题", "light": "浅色", "dark": "深色", "system": "系统", "language": "语言", "currency": "货币" },
+  "common": { "save": "保存", "cancel": "取消", "delete": "删除", "edit": "编辑", "add": "添加", "update": "更新" }
+}

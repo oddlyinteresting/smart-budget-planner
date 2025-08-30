@@ -1,0 +1,12 @@
+{
+  "app": { "name": "Orçamento Inteligente", "tagline": "Seu companheiro financeiro inteligente" },
+  "navigation": { "dashboard": "Painel", "transactions": "Transações", "budget": "Orçamento", "analytics": "Análises", "goals": "Objetivos", "settings": "Configurações" },
+  "dashboard": { "welcome": "Bem-vindo de volta!", "overview": "Aqui está sua visão geral financeira", "totalBalance": "Saldo Total", "income": "Receita", "expenses": "Despesas", "availableFunds": "Fundos disponíveis", "thisMonth": "Este mês", "quickActions": "Ações Rápidas", "addTransaction": "Adicionar Transação", "viewBudget": "Ver Orçamento" },
+  "transactions": { "title": "Transações", "search": "Buscar transações...", "all": "Todas", "income": "Receita", "expense": "Despesas", "date": "Data", "amount": "Valor", "total": "Total" },
+  "addTransaction": { "title": "Adicionar Transação", "amount": "Valor", "description": "Descrição", "category": "Categoria", "addIncome": "Adicionar Receita", "addExpense": "Adicionar Despesa" },
+  "budget": { "title": "Categorias de Orçamento", "totalBudget": "Orçamento Total", "totalSpent": "Total Gasto", "remaining": "Restante" },
+  "analytics": { "title": "Análises", "savingsRate": "Taxa de Poupança", "avgTransaction": "Transação Média", "largestExpense": "Maior Despesa" },
+  "goals": { "title": "Objetivos Financeiros", "addGoal": "Adicionar Novo Objetivo", "goalName": "Nome do Objetivo", "targetAmount": "Valor Alvo", "targetDate": "Data Alvo" },
+  "settings": { "title": "Configurações", "appearance": "Aparência", "theme": "Tema", "light": "Claro", "dark": "Escuro", "system": "Sistema", "language": "Idioma", "currency": "Moeda" },
+  "common": { "save": "Salvar", "cancel": "Cancelar", "delete": "Deletar", "edit": "Editar", "add": "Adicionar", "update": "Atualizar" }
+}
